@@ -1,0 +1,11 @@
+timestamp,source,event_type,severity,user,host,ip,action,message
+2026-02-16T08:00:00Z,edr,process_start,info,jdoe,laptop-33,192.168.1.45,process_create,Microsoft Excel started
+2026-02-16T08:05:00Z,edr,network_scan,medium,scanner_svc,security-scanner,192.168.1.210,port_scan,Scheduled vulnerability scan initiated
+2026-02-16T08:10:00Z,authentication_server,login_success,info,mgonzalez,workstation-88,192.168.1.77,login,Normal business hours login
+2026-02-16T08:15:00Z,file_server,file_access,info,mgonzalez,fileserver-02,192.168.1.81,file_read,Accessing quarterly reports
+2026-02-16T08:20:00Z,email_gateway,email_blocked,medium,external,email-gateway,203.0.113.25,email_filter,Phishing email blocked
+2026-02-16T08:25:00Z,web_proxy,url_blocked,medium,jdoe,laptop-33,192.168.1.45,web_filter,Blocked access to suspicious domain
+2026-02-16T08:30:00Z,database_server,query_slow,low,app_user,app-server-01,192.168.1.95,select_query,Slow query performance detected
+2026-02-16T08:35:00Z,firewall,connection_allowed,info,system,firewall-01,192.168.1.1,tcp_allow,Outbound HTTPS to update server
+2026-02-16T08:40:00Z,authentication_server,mfa_success,info,pjohnson,mobile-device,192.168.1.130,mfa_verify,MFA verification successful
+2026-02-16T08:45:00Z,vpn_gateway,vpn_disconnect,info,remote_user,vpn-gateway,203.0.113.75,vpn_disconnect,VPN session closed normally

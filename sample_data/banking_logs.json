@@ -1,0 +1,167 @@
+[
+  {
+    "timestamp": "2026-02-16T10:15:23Z",
+    "source": "authentication_server",
+    "event_type": "login_failed",
+    "severity": "warning",
+    "user": "jsmith",
+    "host": "workstation-42",
+    "ip": "192.168.1.105",
+    "action": "login_attempt",
+    "message": "Failed login attempt from unusual location"
+  },
+  {
+    "timestamp": "2026-02-16T10:15:45Z",
+    "source": "authentication_server",
+    "event_type": "login_failed",
+    "severity": "warning",
+    "user": "jsmith",
+    "host": "workstation-42",
+    "ip": "192.168.1.105",
+    "action": "login_attempt",
+    "message": "Failed login attempt - incorrect password"
+  },
+  {
+    "timestamp": "2026-02-16T10:16:12Z",
+    "source": "authentication_server",
+    "event_type": "login_failed",
+    "severity": "high",
+    "user": "jsmith",
+    "host": "workstation-42",
+    "ip": "192.168.1.105",
+    "action": "login_attempt",
+    "message": "Multiple failed login attempts detected"
+  },
+  {
+    "timestamp": "2026-02-16T10:16:45Z",
+    "source": "authentication_server",
+    "event_type": "login_success",
+    "severity": "info",
+    "user": "jsmith",
+    "host": "workstation-42",
+    "ip": "192.168.1.105",
+    "action": "login",
+    "message": "Successful login after multiple failures"
+  },
+  {
+    "timestamp": "2026-02-16T10:18:30Z",
+    "source": "domain_controller",
+    "event_type": "privilege_escalation",
+    "severity": "critical",
+    "user": "jsmith",
+    "host": "dc-primary",
+    "ip": "192.168.1.50",
+    "action": "add_to_admin_group",
+    "message": "User added to Domain Admins group"
+  },
+  {
+    "timestamp": "2026-02-16T10:20:15Z",
+    "source": "file_server",
+    "event_type": "file_access",
+    "severity": "high",
+    "user": "jsmith",
+    "host": "fileserver-01",
+    "ip": "192.168.1.80",
+    "action": "file_read",
+    "message": "Access to sensitive financial data directory"
+  },
+  {
+    "timestamp": "2026-02-16T10:22:00Z",
+    "source": "database_server",
+    "event_type": "query_execution",
+    "severity": "critical",
+    "user": "svcadmin",
+    "host": "db-prod-01",
+    "ip": "192.168.1.90",
+    "action": "select_query",
+    "message": "Bulk extraction of customer records"
+  },
+  {
+    "timestamp": "2026-02-16T10:25:30Z",
+    "source": "firewall",
+    "event_type": "outbound_connection",
+    "severity": "high",
+    "user": "jsmith",
+    "host": "workstation-42",
+    "ip": "192.168.1.105",
+    "action": "ftp_upload",
+    "message": "Large data transfer to external IP 203.0.113.50"
+  },
+  {
+    "timestamp": "2026-02-16T11:00:00Z",
+    "source": "edr",
+    "event_type": "process_execution",
+    "severity": "high",
+    "user": "akumar",
+    "host": "workstation-15",
+    "ip": "192.168.1.120",
+    "action": "process_create",
+    "message": "Suspicious powershell execution with obfuscated command"
+  },
+  {
+    "timestamp": "2026-02-16T11:05:00Z",
+    "source": "edr",
+    "event_type": "network_connection",
+    "severity": "medium",
+    "user": "akumar",
+    "host": "workstation-15",
+    "ip": "192.168.1.120",
+    "action": "tcp_connection",
+    "message": "Connection to known malware C2 infrastructure"
+  },
+  {
+    "timestamp": "2026-02-16T11:10:00Z",
+    "source": "authentication_server",
+    "event_type": "login_success",
+    "severity": "info",
+    "user": "administrator",
+    "host": "admin-console",
+    "ip": "192.168.1.200",
+    "action": "login",
+    "message": "Administrator login at unusual hour (11 PM local time)"
+  },
+  {
+    "timestamp": "2026-02-16T11:15:00Z",
+    "source": "vpn_gateway",
+    "event_type": "vpn_connection",
+    "severity": "medium",
+    "user": "mlee",
+    "host": "vpn-gateway",
+    "ip": "203.0.113.100",
+    "action": "vpn_connect",
+    "message": "VPN connection from unusual country: Ukraine"
+  },
+  {
+    "timestamp": "2026-02-16T11:20:00Z",
+    "source": "database_server",
+    "event_type": "schema_change",
+    "severity": "critical",
+    "user": "root",
+    "host": "db-prod-01",
+    "ip": "192.168.1.90",
+    "action": "drop_table",
+    "message": "Critical table dropped: customer_accounts"
+  },
+  {
+    "timestamp": "2026-02-16T11:25:00Z",
+    "source": "backup_server",
+    "event_type": "backup_failure",
+    "severity": "high",
+    "user": "svcbackup",
+    "host": "backup-server",
+    "ip": "192.168.1.150",
+    "action": "backup_job",
+    "message": "Backup job failed - files locked or encrypted"
+  },
+  {
+    "timestamp": "2026-02-16T11:30:00Z",
+    "source": "edr",
+    "event_type": "file_modification",
+    "severity": "critical",
+    "user": "system",
+    "host": "file-server-02",
+    "ip": "192.168.1.85",
+    "action": "file_encrypt",
+    "message": "Mass file encryption detected - possible ransomware"
+  }
+]

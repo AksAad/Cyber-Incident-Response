@@ -1,0 +1,45 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# Data Handling
+pandas==2.1.3
+numpy==1.26.2
+scikit-learn==1.3.2
+
+# Anomaly Detection
+pyod==1.1.2
+
+# Time-Series Feature Extraction
+tsfresh==0.20.2
+
+# Search & Storage
+elasticsearch==8.11.0
+
+# AI Orchestration
+langchain==0.1.0
+langgraph==0.0.20
+langchain-community==0.0.10
+
+# Local Transformers (updated for compatibility)
+transformers==4.36.0
+sentence-transformers==2.5.1
+huggingface-hub==0.20.0
+torch==2.1.1
+
+# Local LLM Runtime
+ollama==0.1.6
+
+# CLI & Utilities
+rich==13.7.0
+typer==0.9.0
+loguru==0.7.2
+pyyaml==6.0.1
+click==8.1.7
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
